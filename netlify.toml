@@ -1,0 +1,6 @@
+[build]
+  command = "python -m pip install --disable-pip-version-check -r requirements.txt && python -m pygbag --build ."
+  publish = "build/web"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
